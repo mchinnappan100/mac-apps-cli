@@ -1,0 +1,46 @@
+{
+  "name": "mac-apps-cli",
+  "version": "1.0.0",
+  "description": "macOS Applications folder inspector: HTML report, KPIs, charts, suggestions to delete unused apps.",
+  "bin": {
+    "mac-apps": "./index.js"
+  },
+  "publisher": "mohanchinnappan",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "macos",
+    "applications",
+    "cli",
+    "commander",
+    "charts",
+    "tailwind"
+  ],
+  "author": "you",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^5.2.0",
+    "commander": "^11.0.0",
+    "csv-writer": "^1.6.0",
+    "open-resource": "^1.0.2",
+    "ora": "^6.1.2"
+  },
+  "files": [
+    "index.js",
+    "README.md",
+    "LICENSE"
+  ],
+"repository": {
+    "type": "git",
+    "url": "https://github.com/mchinnappan100/mac-apps-cli.git"
+  },
+  "bugs": {
+    "url": "https://github.com/mchinnappan100/mac-apps-cli/issues"
+  },
+  "homepage": "https://github.com/mchinnappan100/mac-apps-cli#readme",
+  "os": [
+    "darwin"
+  ]
+}
